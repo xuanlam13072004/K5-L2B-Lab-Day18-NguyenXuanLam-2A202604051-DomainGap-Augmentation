@@ -1,0 +1,16 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "So với thu2, thử đổi phong cách màu của ảnh mô phỏng theo ảnh train thật để giảm domain gap.",
+  "augment": {},
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist"
+  }
+}

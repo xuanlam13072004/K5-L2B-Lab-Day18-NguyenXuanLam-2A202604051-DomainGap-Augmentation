@@ -1,0 +1,12 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giảm từ 200 xuống 100 ảnh mô phỏng để xem AP50 trên ảnh thật thay đổi thế nào.",
+  "augment": {},
+  "offline": {}
+}

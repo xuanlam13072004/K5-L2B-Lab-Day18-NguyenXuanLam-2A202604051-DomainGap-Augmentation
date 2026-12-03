@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "So với thu2, chỉ thêm lật ngang để đo tác động lên AP50 trên ảnh thật.",
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {}
+}
